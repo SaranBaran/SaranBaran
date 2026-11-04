@@ -2,7 +2,7 @@
 
 **Sarya Baran Kılıç** — [`SaranBaran`](https://github.com/SaranBaran)
 
-Brown University · **B.S. Computer Science** + **B.A. Comparative Literature** · Class of 2028
+Brown University · **Sc.B. Computer Science** + **A.B. Comparative Literature** · Class of 2028
 
 ```
 > Software development for humanitarian good & digital humanities
