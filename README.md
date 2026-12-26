@@ -17,24 +17,30 @@ Brown University · **Sc.B. Computer Science** + **A.B. Comparative Literature**
 
 | project | role | status |
 |--------|------|--------|
+| CNTR — torture-allegation database | Researcher & Developer Lead — open-source, case-level database built around the Istanbul Protocol | `RUNNING` |
 | Brown Visual Computing Lab | Research Asst — 3D mesh AI & segmentation w/ PartField | `RUNNING` |
 | Impact Afghanistan 2.0 | Laidlaw Scholar & UTRA — AI tools for archival research | `RUNNING` |
 | Forensic Architecture | Developer | `RUNNING` |
-| [Tech as Prosthetics](https://github.com/brown-cntr/Tech-as-Prosthetics.git)| Fullstack Developer | `RUNNING` |
+| [Tech as Prosthetics](https://github.com/brown-cntr/Tech-as-Prosthetics.git)| Fullstack Developer | `DONE` |
 
 ---
 
 ### `> dir /class-projects` — Class Projects
 
-| project | description |
-|------|-------------|
-| [`Beras`](https://github.com/SaranBaran/Beras) | Python deep learning library built from scratch |
-| [`MLP-and-CNN`](https://github.com/SaranBaran/MLP-and-CNN) | Multilayer perceptron and convolutional neural network implementations |
-| `CachingIO` *(CS300 — academic)* | File caching & I/O system |
-| [`ZenGarden.exe`](https://github.com/bgitig/cs1230-final) | Generative Zen Garden — L-systems, bump mapping, cloth sim |
-| [`LSystem_terrain`](https://github.com/BrownCSCI1230/project-6-final-project-gear-up-SaranBaran) | Procedural tree & rock generation |
-| `GLRenderer.cpp` *(private — academic)* | Real-time OpenGL renderer with shading pipelines |
-| `RayTracer` *(private — academic)* | C++ ray tracer — lighting, shadows & reflection |
+| project | class | description |
+|------|-------|-------------|
+| [`cyber-steering`](https://github.com/jasonwu224/cyber-steering) | Deep Learning (CS 2470) | **Final project:** red-teaming five open-weight models as coding agents with weight abliteration and backdoor training, 295 configurations across 930 sandboxed cyber tasks · I implemented DIM and RDO refusal-direction extraction |
+| `Diffusion Models` *(notebook)* | Deep Learning (CS 2470) | Applications of diffusion with DeepFloyd IF — iterative denoising, classifier-free guidance, SDEdit & visual illusions |
+| [`abliteration-single-direction-tryout`](https://github.com/SaranBaran/abliteration-single-direction-tryout) | Deep Learning (CS 2470) | Refusal removal through a single-direction weight edit, with results |
+| [`RL-for-LLMs`](https://github.com/SaranBaran/RL-for-LLMs) | Deep Learning (CS 2470) | Reinforcement learning for LLMs lab notebook |
+| [`Llama2`](https://github.com/SaranBaran/Llama2) | Deep Learning (CS 2470) | Minimal Llama 2 language model implementation |
+| [`Beras`](https://github.com/SaranBaran/Beras) | Deep Learning (CS 2470) | Python deep learning library built from scratch |
+| [`MLP-and-CNN`](https://github.com/SaranBaran/MLP-and-CNN) | Deep Learning (CS 2470) | Multilayer perceptron and convolutional neural network implementations |
+| `CachingIO` *(private — academic)* | Computer Systems (CS 300) | File caching & I/O system |
+| [`ZenGarden.exe`](https://github.com/bgitig/cs1230-final) | Computer Graphics (CS 1230) | Generative Zen Garden — L-systems, bump mapping, cloth sim |
+| [`LSystem_terrain`](https://github.com/BrownCSCI1230/project-6-final-project-gear-up-SaranBaran) | Computer Graphics (CS 1230) | Procedural tree & rock generation |
+| `GLRenderer.cpp` *(private — academic)* | Computer Graphics (CS 1230) | Real-time OpenGL renderer with shading pipelines |
+| `RayTracer` *(private — academic)* | Computer Graphics (CS 1230) | C++ ray tracer — lighting, shadows & reflection |
 
 ---
 
